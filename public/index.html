@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+    <html lang="en" class="scroll-smooth ">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#0070f3">
+        <meta name="description" content="Frontend Developer Portofolio">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&family=Dancing+Script:wght@400..700&family=Eater&family=Honk:MORF@15&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Mountains+of+Christmas:wght@400;700&family=Noto+Sans+Sundanese:wght@400..700&family=Smooch+Sans:wght@
+        100..900&display=swap" 
+        rel="stylesheet">
+        <title>Tailwind portofolio</title>
+        <link rel="stylesheet" href="build/tailwind.css">
+    </head>
+
+    <body class="font-sans text-gray-900 dark:text-white bg-white dark:bg-dark-background 
+    transition-colors duration-300">
+    <!-- dark mode backgorund gradients -->
+    <div class="fixed inset-0 -z-10 opacity-0 dark:opacity-100 transition-opacity duration-500
+    pointer-events-none">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-secondary/10"></div>
+        </div>
+
+        <!-- header/ navbar -->
+        <header class="fixed w-full top-0 z-50 bg-white/75 dark:bg-dark-background/95 backdrop-blur-sm
+        shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4">
+            <nav class="flex justify-between items-center py-4 ">
+                <div class="flex items-center">
+                    <span class="text-xl font-extrabold">Rvd</span>
+                    <span class="text-primary text-2xl ml-1">•</span>
+                </div>
+                <ul id="mainNav" class="flex space-x-8">
+                    <li>
+                        <a href="#hero"
+                        class="text-gray-700 dark:text-gray-300
+                        hover:text-primary dark:hover:text-primary
+                        transition-colors">Beranda</a>
+                    </li>
+                    <li>
+                        <a href="#about"
+                        class="text-gray-700 dark:text-gray-300
+                        hover:text-primary dark:hover:text-primary
+                        transition-colors">About</a>
+                    </li>
+                    <li>
+                        <a href="#skills"
+                        class="text-gray-700 dark:text-gray-300
+                        hover:text-primary dark:hover:text-primary
+                        transition-colors">Skills</a>
+                    </li>
+                    <li>
+                        <a href="#projects"
+                        class="text-gray-700 dark:text-gray-300
+                        hover:text-primary dark:hover:text-primary
+                        transition-colors">Project</a>
+                    </li>
+                    <li>
+                        <a href="#contact"
+                        class="text-gray-700 dark:text-gray-300
+                        hover:text-primary dark:hover:text-primary
+                        transition-colors">Contact</a>
+                    </li>
+                </ul>
+                <div class="flex items-center space-x-4">
+                    <button id="themeToggle" class="">
+                        <i class="fa-solid fa-moon text-gray-600 dark:text-gray-400"></i>
+                    </button>
+                    <button class="md:hidden p-2" id="menuToggle">
+                        <div class="w-6 h-5 flex flex-col justify-between">
+                            <span class=" w-full h-0.5 bg-gray-600
+                            dark:bg-gray-400 transition-all "></span>
+                            <span class=" w-full h-0.5 bg-gray-600
+                            dark:bg-gray-400 transition-all "></span>
+                            <span class=" w-full h-0.5 bg-gray-600
+                            dark:bg-gray-400 transition-all "></span>
+                        </div>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+            <!-- hero section -->
+            <section id="hero" class="min-h-screen flex items-center pt-14 pb-16
+            relative overflow-hidden">
+                <div class="container mx-auto px-4">
+                    <div class="max-w-4xl mx-auto text-center">
+                        <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-3">
+                            Hello, Saya <span class="bg-gradient-to-t from-primary via-secondary
+                            to-accent bg-clip-text text-transparent">
+                                Revaldi syahmaliah
+                            </span>
+                        </h1>
+
+                        <!-- Animated Text -->
+                        <div class="flex justify-center items-center gap-2 text-xl sm:text-2xl
+                        md:text-3xl font-semibold mb-6 min-h-[45px]">
+
+                            <span class="text-gray-700 dark:text-gray-300">I'M a</span>
+
+                            <span id="rotating-text" class="text-primary"></span>
+
+                            <span class="text-primary animate-blink">|</span>
+
+                        </div>
+                        <p class="text-xl text-gray-600 dark:text-gray-400 mb-8 ">
+                            Ini adalah <strong >tugas akhir semester saya.</strong>
+                           Saya membuat Landing Page portofolio untuk tugas web developer ini.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+                            <a href="#projects" class="px-8 py-3 bg-primary text-white
+                            rounded-lg shadow-lg hover:bg-blue-600 transition-all
+                            duration-300 transform hover:-translate-y-1
+                            hover:shadow-blue-300/30 dark:hover:shadow-blue-500/20
+                            shadow-blue-200/20 dark:shadow-blue-700/10">
+                        view Project
+                        </a>
+                        <a href="#about"
+                        class="px-8 py-3 bg-white 
+                        dark:bg-dark-background-secondary text-gray-900
+                        dark:text-white border border-gray-200
+                        dark:border-gray-700 rounded-lg hover:border-gray-900
+                        dark:hover:border-white transition-colors ">
+                            About
+                        </a>
+                    </div>
+                    <div class=" bg-gray-100 dark:bg-dark-background-secondary
+                    rounded-lg overflow-hidden shadow-lg max-w-2xl mx-auto " 
+                        id="terminal-container">
+                        <div class="flex items-center space-x-2 p-3 bg-gray-200
+                        dark:bg-dark-background">
+                            <span class="w-3 h-3 rounded-full bg-red-500 "></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500 "></span>
+                            <span class="w-3 h-3 rounded-full bg-green-500 "></span>
+                        </div>
+                        <div class="p-6 font-mono terminal-content">
+                            <span class="text-green-500"></span> <span 
+                            class="command-text text-gray-900
+                            dark:text-white">Hello👋</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section id="about" class="min-h-screen flex items-center py-24 translate-y- transition-all duration-500">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                    <div class="">
+                        <!-- Judul -->
+                        <h3 class="mb-2 text-primary">Rekayasa Perangkat Lunak • </h3>
+                        <h2 class="text-4xl font-bold mb-6">About Me</h2>
+                        <!-- paragraft -->
+                        <p class="text-xl text-gray-600 dark:text-gray-400 mb-6">
+                            I'm a frontend developer focused on crafting clean & 
+                            user-friendly experiences.
+                        </p>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">
+                            Lorem ipsum dolor sit amet consectetur, adipisicin
+                            g elit. Iusto fugit, dignissimos natus voluptatibus 
+                            quisquam veniam.
+                        </p>
+                        <p class="text-gray-600 dark:text-gray-400 mb-8">
+                            Lorem ipsum dolor sit amet, consectetur adipisici
+                            g elit. Perspiciatis consectetur repellendus l
+                            ibero cum sunt consequuntur saepe adipisci iure impedit maxime.
+                        </p>
+                        <div class="flex flex-row gap-4 mb-8 ">
+                            <div class="w-full p-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-background-secondary shadow-lg overflow-hidden hover:shadow-xl transition-all
+                                        duration-300 transform hover:-translate-y-1">
+                                <i class="fa-solid fa-code text-primary mb-2 block "></i>
+                                <h3 class="font-bold text-sm mb-3">Code</h3>
+                                <p class="text-xs text-gray-600 dark:text-gray-400">HTML, Tailwind, Css &amp; Java Script</p>
+                            </div>
+                            <div class="w-full p-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-background-secondary  shadow-lg overflow-hidden hover:shadow-xl transition-all
+                                        duration-300 transform hover:-translate-y-1">
+                                <i class="fa-solid fa-microchip text-primary mb-2 block"></i>
+                                <h3 class="font-bold text-sm mb-3">Eksplorasi</h3>
+                                <p class="text-xs text-gray-600 dark:text-gray-400">AI Agent &amp; Arduino uno</p>
+                            </div>
+                            <div class="w-full p-3 rounded-lg border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-background-secondary  shadow-lg overflow-hidden hover:shadow-xl transition-all
+                                        duration-300 transform hover:-translate-y-1">
+                                <i class="fa-solid fa-location-dot text-primary mb-2 block"></i>
+                                <h3 class="font-bold text-sm mb-3">Lokasi</h3>
+                                <p class="text-xs text-gray-600 dark:text-gray-400">Bogor, Jawa Barat</p>
+                            </div>
+                        </div>
+                        <!-- bagian tombol -->  
+                        <div class="flex flex-row gap-4">
+                            <a href="#contact" class="px-8 py-3 bg-primary
+                            text-white rounded-lg shadow-lg hover:bg-blue-600
+                            transition-all duration-300 transform
+                            hover:-translate-y-1 hover:shadow-blue-300/30 
+                            dark:hover:shadow-blue-500/20 shadow-blue-200/
+                            20 shadow-blue-200/20 dark:shadow-blue-700/10 
+                            text-center">
+                                Contact Me 
+                            </a>
+                            <a href="#" class="px-8 py-3 bg-white
+                            dark:bg-dark-background-secondary text-gray-900
+                            dark:text-white border border-gray-200
+                            dark:border-gray-700 rounded-lg
+                            hover:border-gray-900 dark:hover:border-white
+                            transition-colors text-center">Beranda</a>
+                        </div>
+                    </div>
+                    <div class="relative ">
+                        <div class="w-72 h-72 mx-auto animate-morph bg-gradient-to-br
+                        from-primary via-secondary to-accent rounded-full  
+                        relative overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-br
+                            from-primary/50 via-secondary/50 to-accent/50 
+                            rounded-full blur-2xl animate-morph">
+                        </div>
+                        <img src="assets/profil2.jpg" alt="Profile-photo"
+                        class="absolute inset-0 w-full h-full object-cover
+                        z-10">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- skills section -->
+   <!-- skills section -->
+        <section id="skills" class="py-24 bg-gray-50 dark:bg-dark-background-secondary 
+        transition-colors duration-300">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold text-center mb-4">My Skills</h2>
+                <p class="text-xl text-gray-600 dark:text-gray-400 text-center mb-16">
+                    Alat &amp; teknologi yang saya gunakan untuk merakit web, alur kerja, dan eksplorasi
+                </p>
+
+                <div class="max-w-5xl mx-auto space-y-6">
+
+                    <!-- Baris Atas: 2 Kolom Sejajar (Frontend & Tools) -->
+                    <div class="flex flex-row gap-6">
+
+                        <!-- Kartu 1: Frontend & UI -->
+                        <div class="w-full p-6 rounded-lg bg-gradient-to-br from-primary/10 via-transparent to-secondary/10 border border-gray-200 dark:border-gray-700 backdrop-blur-sm shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-12 h-12 rounded-lg bg-primary flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-code text-white text-xl"></i>
+                                </div>
+                                <span class="font-mono text-sm font-bold text-primary">01 / WEB &amp; UI</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Frontend &amp; Interface</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">
+                                Membangun tampilan web yang rapi, responsif, dan nyaman diakses di berbagai ukuran layar.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-full text-sm font-semibold bg-orange-600 text-white">HTML5</span>
+                                <span class="px-3 py-1 rounded-full text-sm font-semibold bg-primary text-white">CSS3</span>
+                                <span class="px-3 py-1 rounded-full text-sm font-semibold bg-primary text-white">Tailwind CSS</span>
+                                <span class="px-3 py-1 rounded-full text-sm font-semibold bg-yellow-600 text-white">JavaScript</span>
+                            </div>
+                        </div>
+
+                        <!-- Kartu 2: Tools & Workflow -->
+                        <div class="w-full p-6 rounded-lg bg-gradient-to-br from-primary/10 via-transparent to-secondary/10 border border-gray-200 dark:border-gray-700 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                            <div class="flex items-center justify-between mb-6">
+                                <div class="w-12 h-12 rounded-lg bg-gray-900 flex items-center justify-center shadow-sm">
+                                    <i class="fa-solid fa-terminal text-white text-xl"></i>
+                                </div>
+                                <span class="font-mono text-sm font-bold text-primary">02 / WORKFLOW</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Tools &amp; Deployment</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mb-6">
+                                Mengelola kode sumber, riwayat perubahan, serta proses pengembangan dan publikasi project.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-full text-sm font-semibold bg-gray-900 text-white">
+                                    <i class="fa-brands fa-github mr-1"></i>GitHub
+                                </span>
+                                <span class="px-3 py-1 rounded-full text-sm font-semibold bg-primary text-white">VS Code</span>
+                                <span class="px-3 py-1 rounded-full text-sm font-semibold bg-teal-400 text-black">Netlify</span>
+                                <span class="px-3 py-1 rounded-full text-sm font-semibold bg-gray-900 text-white">Vercel</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Baris Bawah: Highlight Eksplorasi (AI Agent & Arduino) -->
+                    <div class="w-full p-8 rounded-lg bg-gradient-to-r from-primary/10 via-secondary/10 to-primary/10 border border-gray-200 dark:border-gray-700 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                        <div class="flex flex-row justify-between items-center mb-4">
+                            <div>
+                                <span class="font-mono text-sm font-bold text-primary block mb-1">03 / LAB &amp; EKSPLORASI</span>
+                                <h3 class="text-2xl font-bold">AI Agent &amp; Arduino</h3>
+                            </div>
+                            <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                                <i class="fa-solid fa-microchip text-primary text-2xl"></i>
+                            </div>
+                        </div>
+                        <p class="text-sm text-gray-600 dark:text-gray-400 mb-6 max-w-2xl">
+                            Eksperimen membuat alur AI Agent untuk web sekaligus merakit dan memprogram perangkat keras mikrokontroler seperti Arduino, sensor, dan motor.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-4 py-1 rounded-full text-sm font-semibold bg-primary text-white">AI Agent</span>
+                            <span class="px-4 py-1 rounded-full text-sm font-semibold bg-teal-400 text-black">Arduino Mega / Uno</span>
+                            <span class="px-4 py-1 rounded-full text-sm font-semibold bg-gray-900 text-white">Sensor &amp; Aktuator</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+     <!-- Projects section -->
+      <section id="projects" class="py-24 translate-y-4 transition-all
+      duration-500">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Features Projects</h2>
+            <p class="text-xl text-gray-600 dark:text-gray-400 text-center
+            mb-16">
+                Ini adalah project saya yang menggunakan react js dan juga next js 
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- projects card 1 -->
+                 <div class="bg-white dark:bg-dark-background rounded-lg
+                 shadow-lg overflow-hidden hover:shadow-xl transition-all
+                 duration-300 transform hover:-translate-y-1">
+                    <div class="h-64 relative">
+                        <img src="assets/projek1.png" alt="" 
+                        class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/20"></div>
+                    </div>
+                    <div class="p-6 ">
+                        <h3 class="text-xl font-bold mb-4">Portofolio React JS 
+                            & Next JS #demo</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4 h-16">
+                                Ini adalah project portofolio saya menggunakan React Js & Next Js,
+                                Saya membuat portofolio ini hanya untuk menambah nambah project saya
+                                saja. 
+                            </p>
+                            <div class="flex flex-wrap gap-2 py-6">
+                                <span 
+                                class="px-3 py-1 bg-orange-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">HTML5
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-purple-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">CSS3
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-sky-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">REACT JS
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-yellow-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">NEXT JS
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-gray-900
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">REACT BIT
+                            </span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="#" class="px-4 py-1 bg-teal-400 text-black
+                                rounded-lg hover:bg-teal-200 transition-colors">
+                                    Netlify
+                                </a>
+                                <a href="https://github.com/revaldi260904-hub" class="flex items-center px-3 py-1 bg-gray-100 text-gray-600
+                                dark:text-gray-400 hover:text-primary 
+                                dark:hover:text-primary transition-colors shadow-lg rounded-lg">
+                                    <i class="fa-brands fa-github mr-2"></i>
+                                    code
+                                </a>
+                            </div>
+                    </div>
+                </div>
+                <!-- projects card 2 -->
+                 <div class="bg-white dark:bg-dark-background rounded-lg
+                 shadow-lg overflow-hidden hover:shadow-xl transition-all
+                 duration-300 transform hover:-translate-y-1">
+                    <div class="h-64 relative">
+                        <img src="assets/projek2.png" alt="" 
+                        class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/20"></div>
+                    </div>
+                    <div class="p-6 ">
+                        <h3 class="text-xl font-bold mb-4">AI Agent React JS 
+                            & Next JS #demo</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4 h-16">
+                                Ini adalah project Ai Agent saya menggunakan React Js & Next Js,
+                                Saya membuat Ai Agent ini hanya untuk menambah nambah project saya
+                                saja. 
+                            </p>
+                            <div class="flex flex-wrap gap-2 py-6">
+                                <span 
+                                class="px-3 py-1 bg-orange-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">HTML5
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-purple-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">CSS3
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-sky-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">REACT JS
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-yellow-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">NEXT JS
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-gray-100
+                                dark:bg-dark-background-secondary text-gray-900
+                                dark:text-gray-400 rounded-full text-sm shadow-lg">SUPABASE
+                            </span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="#" class="px-4 py-1 bg-teal-400 text-black
+                                rounded-lg hover:bg-teal-200 transition-colors">
+                                    Netlify
+                                </a>
+                                <a href="https://github.com/revaldi260904-hub" class="flex items-center px-3 py-1 bg-gray-100 text-gray-600
+                                dark:text-gray-400 hover:text-primary
+                                dark:hover:text-primary transition-colors shadow-lg rounded-lg ">
+                                    <i class="fa-brands fa-github mr-2"></i>
+                                    code
+                                </a>
+                            </div>
+                    </div>
+                </div>
+                <!-- projects card 3 -->
+                 <div class="bg-white dark:bg-dark-background rounded-lg
+                 shadow-lg overflow-hidden hover:shadow-xl transition-all
+                 duration-300 transform hover:-translate-y-1">
+                    <div class="h-64 relative">
+                        <img src="assets/projek3.png" alt="" 
+                        class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/20"></div>
+                    </div>
+                    <div class="p-6 ">
+                        <h3 class="text-xl font-bold mb-4">Portofolio  React JS 
+                            & Next JS #deploy</h3>
+                            <p class="text-gray-600 dark:text-gray-400 mb-4 h-16">
+                                Ini adalah project Portofolio saya menggunakan React Js & Next Js,
+                                Saya membuat Portofolio ini hanya untuk menambah nambah project saya
+                                saja. 
+                            </p>
+                            <div class="flex flex-wrap gap-2 py-6">
+                                <span 
+                                class="px-3 py-1 bg-orange-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">HTML5
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-purple-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">CSS3
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-sky-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">REACT JS
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-yellow-600
+                                dark:bg-dark-background-secondary text-gray-100
+                                dark:text-gray-400 rounded-full text-sm">NEXT JS
+                            </span>
+                                <span 
+                                class="px-3 py-1 bg-teal-400
+                                dark:bg-dark-background-secondary text-gray-900
+                                dark:text-gray-400 rounded-full text-sm shadow-lg">NETLIFY
+                            </span>
+                            </div>
+                            <div class="flex gap-4">
+                                <a href="https://revaldi-16.netlify.app/" class="px-4 py-1 bg-teal-400 text-black
+                                rounded-lg hover:bg-teal-200 transition-colors">
+                                    Netlify
+                                </a>
+                                <a href="https://github.com/revaldi260904-hub" class="flex items-center px-3 py-1 bg-gray-100 text-gray-600
+                                dark:text-gray-400 hover:text-primary
+                                dark:hover:text-primary transition-colors shadow-lg rounded-lg ">
+                                    <i class="fa-brands fa-github mr-2"></i>
+                                    code
+                                </a>
+                            </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+      </section>
+
+      <!-- Contact section -->
+       <section id="contact" class="py-24 translate-y-4 transition-all
+       duration-500">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">Contact</h2>
+            <p class="text-xl text-gray-600 dark:text-gray-400 text-center
+            mb-16">
+                Hubungi saya melalui media sosial saya
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- contact info -->
+                 <div class="col-span-1 grid grid-cols-1 gap-6">
+                    <!-- Email -->
+                     <div class="bg-white dark:bg-dark-background p-6
+                     shadow-lg hover:-translate-y-1 transition-all text-center">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex
+                        items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-envelope text-primary 
+                            text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Email</h3>
+                        <p class="text-gray-600 dark:text-gray-400">revaldi260904@gmail.com</p>
+                    </div> 
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/6285814540180?text=Halo%20Revaldi%2C%20saya%20ingin%20menghubungi%20Anda."
+                    target="_blank" rel="noopener noreferrer"
+                    class="block bg-white dark:bg-dark-background p-6
+                    shadow-lg text-center hover:-translate-y-1 transition-all duration-300">
+                        <div class="w-12 h-12 bg-green-500/10 rounded-full flex
+                        items-center justify-center mx-auto mb-4">
+                            <i class="fa-brands fa-whatsapp text-green-500 
+                            text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">WhatsApp</h3>
+                        <p class="text-gray-600 dark:text-gray-400">+62 858-1454-0180</p>
+                    </a>
+                    <!-- Location -->
+                     <div class="bg-white dark:bg-dark-background p-6
+                     shadow-lg hover:-translate-y-1 transition-all text-center">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex
+                        items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-map-location-dot text-primary 
+                            text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Location</h3>
+                        <p class="text-gray-600 dark:text-gray-400">Serena, Bogor, Jawa Barat</p>
+                    </div> 
+                    <!-- Social -->
+                     <div class="bg-white dark:bg-dark-background p-6
+                     shadow-lg hover:-translate-y-1 transition-all text-center">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex
+                        items-center justify-center mx-auto mb-4">
+                            <i class="fa-solid fa-globe text-primary 
+                            text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Social</h3>
+                        <div class="flex justify-center space-x-4">
+                            <a href="https://github.com/revaldi260904-hub" class="w-10 h-10 bg-gray-100 
+                            dark:bg-dark-background-secondary rounded-full flex
+                            items-center justify-center text-gray-600
+                            hover:text-primary dark:hover:text-primary
+                            dark:text-gray-400 transition-all duration-300">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                            <a href="" class="w-10 h-10 bg-gray-100 
+                            dark:bg-dark-background-secondary rounded-full flex
+                            items-center justify-center text-gray-600
+                            hover:text-primary dark:hover:text-primary
+                            dark:text-gray-400 transition-all duration-300">
+                            <i class="fa-brands fa-tiktok"></i>
+                            
+                        </a>
+                            <a href="#" class="w-10 h-10 bg-gray-100 
+                            dark:bg-dark-background-secondary rounded-full flex
+                            items-center justify-center text-gray-600
+                            hover:text-primary dark:hover:text-primary
+                            dark:text-gray-400 transition-all duration-300">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        </div>
+                    </div> 
+                 </div>
+
+                 <!-- contact form -->
+                  <div class="col-span-2">
+                   <form id="contactForm" class="bg-white dark:bg-dark-background p-8 rounded-lg shadow-lg">
+    <input type="hidden" name="access_key" value="adf43dff-058c-41e5-ad22-3a97cf73cb18">
+    
+    <h3 class="text-2xl font-bold mb-6">Kirim pesan</h3>
+    <div class="space-y-6">
+        <div>
+            <label for="name" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Nama</label>
+            <input type="text" name="name" id="name" required class="w-full px-4 py-3 rounded-lg
+             border border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-background-secondary
+              text-gray-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent
+               transition-colors outline-none">
+        </div>
+        <div>
+            <label for="email" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Email</label>
+            <input type="email" name="email" id="email" required class="w-full px-4 py-3 rounded-lg border
+             border-gray-200 dark:border-gray-700 bg-white dark:bg-dark-background-secondary text-gray-900
+              dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-colors outline-none">
+        </div>
+        <div>
+            <label for="message" class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Message</label>
+            <textarea name="message" id="message" rows="5" required class="w-full px-4 py-3 rounded-lg border border-gray-200
+             dark:border-gray-700 bg-white dark:bg-dark-background-secondary text-gray-900 dark:text-white focus:ring-2
+              focus:ring-primary focus:border-transparent transition-colors outline-none"></textarea>
+        </div>
+        <button type="submit" id="submitBtn" class="w-full px-8 py-3 bg-primary text-white rounded-lg shadow-lg hover:bg-blue-600
+         transition-all duration-300 transform hover:-translate-y-1 hover:shadow-blue-300/30 dark:hover:shadow-blue-500/20 shadow-blue-200/20
+          dark:shadow-blue-700/10 ">Kirim Pesan</button>
+    </div>
+</form>
+                  </div>
+
+            </div>
+
+        </div>
+       </section>
+
+       <!-- footer  section-->
+        <footer class="bg-gray-50 dark:bg-dark-background-secondary py-12">
+            <div class="container mx-auto px-4 ">
+                <div class="flex flex-row justify-between items-center mb-8">
+                    <div class="flex items-center mb-0 hover:-translate-y-1 transition-all">
+                        <span class="text-xl font-extrabold ">Rvd</span>
+                        <span class="text-primary text-2xl ml-1">•</span>
+                    </div>
+                    <ul class="flex flex-wrap justify-center gap-6 mb-0">
+                        <li>
+                            <a href="#beranda" class="text-gray-400
+                            hover:text-primary dark:hover:text-primary
+                            transition-colors">Beranda</a>
+                        </li>
+                        <li>
+                            <a href="#about" class="text-gray-400
+                            hover:text-primary dark:hover:text-primary
+                            transition-colors">About</a>
+                        </li>
+                        <li>
+                            <a href="#skills" class="text-gray-400
+                            hover:text-primary dark:hover:text-primary
+                            transition-colors">Skills</a>
+                        </li>
+                        <li>
+                            <a href="#projects" class="text-gray-400
+                            hover:text-primary dark:hover:text-primary
+                            transition-colors">Project</a>
+                        </li>
+                        <li>
+                            <a href="#contact" class="text-gray-400
+                            hover:text-primary dark:hover:text-primary
+                            transition-colors">Contact</a>
+                        </li>
+                    </ul>
+                    <div class="flex gap-4">
+                        <a href="https://github.com/revaldi260904-hub" class="text-gray-600 dark:text-gray-400
+                        hover:text-primary dark:hover:text-primary
+                        hover:-translate-y-1 transition-all">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@val11380" class="text-gray-600 dark:text-gray-400
+                        hover:text-primary dark:hover:text-primary
+                        hover:-translate-y-1 transition-all">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="text-gray-600 dark:text-gray-400
+                        hover:text-primary dark:hover:text-primary
+                        hover:-translate-y-1 transition-all">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="text-center text-gray-600 dark:text-gray-400
+                text-sm">
+                    <p >&copy; <span class="text-slate-800 hover:text-orange-600">2026</span> 
+                        <span class="hover:text-primary dark:hover:text-primary
+                         transition-colors">Revaldi Portofolio</span> . <span class="">Hello Guys</span>👋</p>
+                </div>
+            </div>
+        </footer>
+            
+        <script src="script.js"></script>
+        
+    </body>
+    </html>
